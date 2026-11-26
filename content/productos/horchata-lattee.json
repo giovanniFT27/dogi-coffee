@@ -1,0 +1,14 @@
+{
+  "title": "HORCHATA LATTEE",
+  "category": "Bebidas Frías",
+  "hasSizes": true,
+  "price": "",
+  "smallPrice": 60,
+  "largePrice": 70,
+  "description": "La combinación perfecta de horchata y café, refrescante y dulce a la vez",
+  "image": "/dogi-coffee/assets/images/horchatalate1.jpg",
+  "gallery": [
+    "/dogi-coffee/assets/images/horchatalate2.jpg",
+    "/dogi-coffee/assets/images/horchatalate3.jpg"
+  ]
+}
